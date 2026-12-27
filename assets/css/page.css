@@ -259,3 +259,7 @@ footer { padding: 96px 0 28px; background: var(--dark); color: #f3ede3; }
 #booking select { font-size: 16px; padding-right: 30px; background-position: right 9px center; }
 .way li p, #booking #mode { color: var(--p-ink); }
 @media (min-width: 1001px) { .work:not(.work--big) .shot { aspect-ratio: 2 / 1; } }
+
+/* These headings take focus by script, so a screen reader starts from them. Nobody can act on them: no ring */
+#booking h2:focus, .who h2:focus, #with .who h2:focus:not(:focus-visible) { outline: none !important; }
+.map { width: 100%; }
